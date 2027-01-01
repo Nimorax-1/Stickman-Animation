@@ -1,6 +1,24 @@
+
 body{
-    background-color: lightskyblue;
+    height: 100%;
+    margin: 40%;
+    background: linear-gradient(
+        to top,
+	#f5c147 25%,
+    #bd121291 75%,
+    #4313638e 100%
+    );
     overflow: hidden;
+}
+.Sun{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: rgb(214, 16, 2);
+    left: 43%;
+    top: 50%;
+    box-shadow: 2px 4px 40px 20px rgba(255, 68, 0, 0.689);
 }
 .sand{
     position: absolute;
@@ -15,7 +33,7 @@ body{
     width: 50px;
     height: 200px;
     left: 300px;
-    top: 210px;
+    bottom: 138px;
     opacity: 60%;
     scale: 30%;
 }
@@ -85,8 +103,8 @@ body{
     width: 50px;
     height: 200px;
     left: 800px;
-    top: 215px;
-    scale: 60%;
+    bottom: 120px;
+    scale: 65%;
     opacity: 80%;
 }
 .cactus_body2{
@@ -163,7 +181,7 @@ body{
     width: 50px;
     height: 200px;
     left: 550px;
-    top: 210px;
+    bottom: 140px;
     opacity: 50%;
     scale: 25%;
 }
