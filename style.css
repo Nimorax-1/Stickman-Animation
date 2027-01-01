@@ -22,11 +22,62 @@ body{
 }
 .sand{
     position: absolute;
-    background-color: rgb(226, 202, 118);
+    background: linear-gradient(
+        to top,
+	#e8aa1a 25%,
+    #e39a2dfe 75%,
+    #ef6b3b 100%
+    );
     width: 2000px;
     height: 300px;
     left: -100px;
     bottom: -80px;
+}
+.CloudBody1{
+    position: absolute;
+    left: 100px;
+    top: 100px;
+    width: 500px;
+    height: 70px;
+    background-color: rgba(243, 85, 6, 0.532);
+    border-radius: 40%;
+}
+.CloudBody2{
+    position: absolute;
+    left: 230px;
+    top: 70px;
+    width: 450px;
+    height: 40px;
+    background-color: rgba(243, 85, 6, 0.532);
+    border-radius: 40%;
+}
+.CloudBody3{
+    position: absolute;
+    left: 50px;
+    top: 180px;
+    width: 700px;
+    height: 40px;
+    background-color: rgba(243, 85, 6, 0.532);
+    border-radius: 40%;
+}
+.Cloud1{
+    position: absolute;
+    left: -200px;
+    top: 2px;
+}
+.Cloud2{
+    position: absolute;
+    right: 800px;
+    top: 35%;
+    scale: 70%;
+    opacity: 70%;
+}
+.Cloud3{
+    position: absolute;
+    right: 30%;
+    top: 10%;
+    scale: 80%;
+    opacity: 80%;
 }
 .cactus1{
     position: absolute;
